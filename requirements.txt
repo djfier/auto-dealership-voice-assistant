@@ -1,0 +1,8 @@
+# Project dependencies
+fastapi
+uvicorn
+langchain
+langchain-openai
+crewai
+pydantic
+python-dotenv

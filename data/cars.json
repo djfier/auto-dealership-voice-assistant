@@ -1,0 +1,80 @@
+{
+  "cars": [
+    {
+      "type": "SUV",
+      "models": [
+        {
+          "name": "Toyota RAV4",
+          "variant": "Hybrid XLE",
+          "features": [
+            "Hybrid Powertrain",
+            "All-Wheel Drive",
+            "Adaptive Cruise Control",
+            "Lane Keep Assist",
+            "Apple CarPlay / Android Auto"
+          ]
+        },
+        {
+          "name": "Honda CR-V",
+          "variant": "EX-L",
+          "features": [
+            "Turbocharged Engine",
+            "Leather Seats",
+            "Blind Spot Monitoring",
+            "Power Tailgate",
+            "Remote Start"
+          ]
+        },
+        {
+          "name": "Hyundai Tucson",
+          "variant": "Limited",
+          "features": [
+            "Panoramic Sunroof",
+            "360-Degree Camera",
+            "Wireless Charging",
+            "Smart Cruise Control",
+            "Heated & Ventilated Seats"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Sedan",
+      "models": [
+        {
+          "name": "Toyota Camry",
+          "variant": "XSE",
+          "features": [
+            "Sport-Tuned Suspension",
+            "Dual-Zone Climate Control",
+            "Lane Tracing Assist",
+            "Wireless Apple CarPlay",
+            "Premium Audio System"
+          ]
+        },
+        {
+          "name": "Honda Accord",
+          "variant": "Touring Hybrid",
+          "features": [
+            "Hybrid Powertrain",
+            "Head-Up Display",
+            "Adaptive Damper System",
+            "Google Built-In",
+            "Heated Front & Rear Seats"
+          ]
+        },
+        {
+          "name": "Hyundai Elantra",
+          "variant": "Limited",
+          "features": [
+            "Digital Instrument Cluster",
+            "Forward Collision Avoidance",
+            "Smart Key with Push Start",
+            "Wireless Phone Charging",
+            "Bose Premium Sound System"
+          ]
+        }
+      ]
+    }
+  ]
+}
